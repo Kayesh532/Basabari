@@ -1,0 +1,9 @@
+{
+  "name": "BasaBari",
+  "short_name": "BasaBari",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f7f8",
+  "theme_color": "#155e75",
+  "lang": "bn"
+}
